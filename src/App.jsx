@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 
 // À renseigner : adresse de votre portfolio une fois déployé sur Netlify
-const PORTFOLIO_URL = 'https://VOTRE-PORTFOLIO.netlify.app'
+const PORTFOLIO_URL = 'https://leondroh.netlify.app/'
 const GITHUB = 'https://github.com/ramarokoto2846'
 const EMAIL = 'leondroh.p18@gmail.com'
 
